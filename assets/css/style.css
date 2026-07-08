@@ -23,6 +23,7 @@ header {
 .logo {
     width: 50%;
 }
+
 /* .nav-buttons{
     max-width: 30%;
 } */
@@ -42,7 +43,7 @@ header {
     box-shadow: 0px 0px 5px #27AE60;
 }
 
- .nav-buttons button:first-child {
+.nav-buttons button:first-child {
     margin-right: 20px;
     border: 1px solid green;
     border-radius: 8px;
@@ -51,7 +52,7 @@ header {
     color: #27AE60;
     font-size: 15px;
     transition: filter 0.3s ease-in-out;
-} 
+}
 
 .nav-buttons>button:last-child:hover {
     cursor: pointer;
@@ -493,23 +494,15 @@ form button:hover {
 .circle-img img {
     position: absolute;
     bottom: 0px;
-    bottom: 0px;
-<<<<<<< HEAD
-    right: -537px;
-=======
-    right: -494px;
->>>>>>> 71a396fc9e4d9e2fd7be05bc84287ff1f889c849
+    left: 293px;
+
 }
 
 .certificate img {
     width: 420px;
     position: absolute;
     left: 30px;
-<<<<<<< HEAD
     top: 12px;
-=======
-    top: 11px;
->>>>>>> 71a396fc9e4d9e2fd7be05bc84287ff1f889c849
 }
 
 /* Get Certified  End*/
@@ -711,7 +704,7 @@ form button:hover {
     margin-bottom: 50px;
     display: flex;
     gap: 50px;
-
+    justify-content: center;
 }
 
 .frame {
@@ -756,7 +749,8 @@ form button:hover {
     max-width: 1320px;
     position: relative;
     display: flex;
-    margin: 0px auto 50px auto;
+    margin: auto;
+    left: 131px;
 }
 
 .row6-2 img {
