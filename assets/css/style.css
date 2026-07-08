@@ -494,14 +494,22 @@ form button:hover {
     position: absolute;
     bottom: 0px;
     bottom: 0px;
+<<<<<<< HEAD
     right: -537px;
+=======
+    right: -494px;
+>>>>>>> 71a396fc9e4d9e2fd7be05bc84287ff1f889c849
 }
 
 .certificate img {
     width: 420px;
     position: absolute;
     left: 30px;
+<<<<<<< HEAD
     top: 12px;
+=======
+    top: 11px;
+>>>>>>> 71a396fc9e4d9e2fd7be05bc84287ff1f889c849
 }
 
 /* Get Certified  End*/
