@@ -23,9 +23,9 @@ header {
 .logo {
     width: 50%;
 }
-.nav-buttons{
+/* .nav-buttons{
     max-width: 30%;
-}
+} */
 
 .logo img {
     max-width: 240px;
@@ -311,7 +311,7 @@ form button:hover {
 }
 
 .row2 {
-    width: 1271px;
+    max-width: 1271px;
     margin: auto;
     margin-top: 80px;
 }
@@ -494,14 +494,14 @@ form button:hover {
     position: absolute;
     bottom: 0px;
     bottom: 0px;
-    right: -579px;
+    right: -537px;
 }
 
 .certificate img {
-    width: 379px;
+    width: 420px;
     position: absolute;
-    left: 10px;
-    top: -115px;
+    left: 30px;
+    top: 12px;
 }
 
 /* Get Certified  End*/
